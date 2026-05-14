@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Advocate Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== BOOK APPOINTMENT BUTTON ===== -->
+    <div class="top-bar">
+        <h2>Need Legal Help? We're Here for You</h2>
+        <button class="btn-book" onclick="showBookingPage()">📞 Book an Appointment</button>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-menu">
+            <li><a href="#home" class="active" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#images" onclick="closeMenu()">Images</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact Us</a></li>
+            <li class="admin-nav-item"><button onclick="showLoginModal()" title="Admin Panel (Ctrl+Shift+A)" style="background:#e94560;color:#fff;border:none;padding:10px 18px;border-radius:6px;font-size:0.85rem;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:6px;">⚙️ Admin<span class="admin-notif-badge" id="admin-notif-badge" style="display:none;font-size:0.65rem;background:#c0392b;color:#fff;min-width:16px;height:16px;border-radius:50%;padding:0 5px;text-align:center;vertical-align:middle;">0</span></button></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HERO + ABOUT SECTION ===== -->
+    <section class="hero-about" id="home">
+        <div class="container">
+            <div class="hero-about-wrapper">
+                <div class="about-content">
+                    <h2>About <span>Advocate</span> Center</h2>
+                    <p class="about-subtitle">Dedicated to justice, driven by results — meet the team behind your legal success.</p>
+                    <div class="about-text">
+                        <h3>Advocating for <span>Your Rights</span> Since 2005</h3>
+                        <p>At Advocate Center, we believe everyone deserves fair and expert legal representation. Our team of experienced attorneys has successfully handled thousands of cases across civil, criminal, corporate, and family law.</p>
+                        <p>We combine deep legal expertise with a personal touch — every client is treated like family, and every case is fought like it's our own.</p>
+                        <p>Our mission is simple: deliver justice, uphold the law, and protect what matters most to you.</p>
+                        <a href="#contact" class="btn-readmore">Get in Touch →</a>
+                    </div>
+                </div>
+                <div class="about-photo">
+                    <div class="circle-frame">
+                        <img src="advcate.jpeg" alt="Lead Advocate">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES / LAWS SECTION ===== -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span>Laws & Services</span></h2>
+            <p class="section-subtitle">Expert legal counsel across a wide range of practice areas — backed by experience and dedication.</p>
+            <div class="services-grid">
+                <!-- Videos rendered dynamically by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== IMAGES GALLERY ===== -->
+    <section class="section" id="images" style="background:#f0f2f5;">
+        <div class="container">
+            <h2 class="section-title">Our <span>Gallery</span></h2>
+            <p class="section-subtitle">A glimpse into our office, events, and courtroom victories.</p>
+            <div class="gallery-grid">
+                <!-- Images rendered dynamically by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT BANNER ===== -->
+    <section class="contact-banner" id="contact">
+        <h2>Need Legal Assistance?</h2>
+        <p>Don't face your legal challenges alone. Let our experienced team guide you every step of the way.</p>
+        <a href="#" class="btn-contact" onclick="showBookingPage(); return false;">📞 Contact Us Today</a>
+        <p style="margin-top:18px; font-size:0.9rem; opacity:0.7;">📧 info@advocatecenter.com &nbsp;|&nbsp; 📱 +1 (555) 123-4567</p>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2026 <span>Advocate Center</span>. All rights reserved. | Privacy Policy | Terms of Service</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
